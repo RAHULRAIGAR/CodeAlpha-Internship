@@ -1,133 +1,46 @@
-# 🚀 CodeAlpha Internship | Data Analytics Portfolio
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Data_Analytics-blue?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/NumPy-Analysis-013243?style=for-the-badge&logo=numpy" />
-  <img src="https://img.shields.io/badge/Pandas-Data_Processing-150458?style=for-the-badge&logo=pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge" />
-</p>
+# CodeAlpha - Exploratory Data Analysis (EDA)
 
-<p align="center">
-  <b>Turning Raw Data into Meaningful Insights.</b>
-</p>
+## Project Overview
+This project performs Exploratory Data Analysis on a sales dataset using Python.
 
+## Objectives
+- Understand sales data.
+- Analyze regional sales performance.
+- Identify category-wise sales trends.
+- Explore statistical patterns.
+- Generate meaningful business insights.
 
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
----
+## Analysis Performed
+- Dataset overview
+- Missing value analysis
+- Statistical summary
+- Regional sales analysis
+- Category-wise sales analysis
+- Sales distribution analysis
 
-## 👨‍💻 About This Repository
+## Project Outputs
+- Sales Dataset
+- Sales by Region Chart
+- Sales by Category Chart
+- Sales Distribution Chart
+- Statistical Summary
 
-Welcome to my **CodeAlpha Data Analytics Internship Portfolio**.
-
-This repository showcases my practical work in data analysis, data cleaning, exploratory data analysis (EDA), statistical analysis, and data visualization using Python.
-
-The objective of these projects is to transform raw datasets into meaningful insights through analytical techniques and visual storytelling.
-
-## 📂 Projects
-
-### 01. Exploratory Data Analysis (EDA)
-
-An analytical project focused on understanding datasets and discovering meaningful patterns.
-
-**Key Activities:**
-
-- Data cleaning and preprocessing
-- Handling missing values
-- Exploratory Data Analysis
-- Statistical summaries
-- Identifying trends and patterns
-- Extracting actionable insights
-
-### 02. Sales Data Visualization
-
-A data visualization project focused on analyzing sales performance across different business dimensions.
-
-**Key Analysis:**
-
-- Regional Sales Analysis
-- Category-wise Sales Analysis
-- Monthly Sales Trends
-- Profit Analysis
-- Sales Distribution
-- Business Performance Insights
-
-**Visualizations include:**
-
-- Bar Charts
-- Distribution Charts
-- Trend Analysis
-- Regional Comparison
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose                   |
-| ---------- | ------------------------- |
-| Python     | Programming               |
-| NumPy      | Numerical Computing       |
-| Pandas     | Data Manipulation         |
-| Matplotlib | Data Visualization        |
-| Seaborn    | Statistical Visualization |
-
----
-
-## 📊 Project Highlights
-
-- Practical experience with real-world data analysis workflows.
-- Transforming raw data into structured datasets.
-- Creating meaningful charts and visual reports.
-- Identifying business trends and performance patterns.
-- Applying Python libraries to solve analytical problems.
-
----
-
-## 📁 Repository Structure
-
-```text
-CodeAlpha-Internship/
-│
-├── CodeAlpha_EDA/
-│   ├── eda_report.py
-│   └── README.md
-│
-├── CodeAlpha_DataVisualization/
-│   ├── outputs/
-│   ├── sales_dashboard.py
-│   ├── visualization.py
-│   ├── visualization_report.py
-│   ├── sales_summary.csv
-│   └── README.md
-│
-└── README.md
+## How to Run
+```bash
+python -m pip install pandas numpy matplotlib seaborn
+python eda_analysis.py
 ```
 
----
+## Dataset
+A synthetically generated sales dataset containing 1,000 records.
 
-## 🎯 Learning Outcomes
-
-- Strengthened Python programming skills.
-- Improved data cleaning and preprocessing techniques.
-- Developed analytical thinking and problem-solving skills.
-- Learned to communicate insights through visualizations.
-- Gained practical exposure to data analytics projects.
-
----
-
-## 👨‍🎓 About Me
-
-**Rahul Raigar**
-
-Aspiring Data Analyst | Python | SQL | Power BI | Excel
-
-Passionate about working with data, discovering insights, and building meaningful analytical solutions.
-
----
-
-<p align="center">
-  ⭐ If you find this repository interesting, consider giving it a star!
-</p>
-
-<p align="center">
-  <b>Thank you for visiting my repository!</b>
-</p>
+## Author
+CodeAlpha Data Analytics Intern
