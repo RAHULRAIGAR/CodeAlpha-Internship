@@ -1,6 +1,15 @@
 # 🚀 CodeAlpha Internship | Data Analytics Portfolio
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data%20Analytics-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data%20Analytics-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-Analysis-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-Analysis-013243?style=for-the-badge\&logo=numpy)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge\&logo=pandas)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge](https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Data_Analytics-blue?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/NumPy-Analysis-013243?style=for-the-badge&logo=numpy" />
+  <img src="https://img.shields.io/badge/Pandas-Data_Processing-150458?style=for-the-badge&logo=pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>Turning Raw Data into Meaningful Insights.</b>
+</p>
 
 \<p align="center">   \<b>Turning Raw Data into Meaningful Insights.\</b> \</p>
 
@@ -115,10 +124,10 @@ Passionate about working with data, discovering insights, and building meaningfu
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this repository interesting, consider giving it a star!
-\</p>
+<p align="center">
+  ⭐ If you find this repository interesting, consider giving it a star!
+</p>
 
-\<p align="center">
-&#x20; \<b>Thank you for visiting my repository!\</b>
-\</p>
+<p align="center">
+  <b>Thank you for visiting my repository!</b>
+</p>
