@@ -11,7 +11,7 @@
   <b>Turning Raw Data into Meaningful Insights.</b>
 </p>
 
-\<p align="center">   \<b>Turning Raw Data into Meaningful Insights.\</b> \</p>
+
 
 ---
 
